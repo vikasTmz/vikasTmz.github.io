@@ -1,16 +1,32 @@
 [
 	{
-		"id": "liftingsvg",
+		"id": "agenticgraphics",
+		"title": "[WIP] Agentic Graphics for Inverse Problems",
+		"authors": [
+			"Vikas Thamizharasan"
+		],
+		"venue": "Blogpost 2026",
+		"date": "2026-11-01",
+		"links": [
+			{
+				"type": "link",
+				"name": "",
+				"target": "https://vikastmz.github.io/writing/agent_primitives/"
+			}
+		]
+	},
+	{
+		"id": "lightingsvg_mug",
 		"title": "[WIP] Lifting SVGs to 3D",
 		"authors": [
 			"Vikas Thamizharasan"
 		],
-		"venue": "",
+		"venue": "Blogpost 2026",
 		"date": "2026-10-01",
 		"links": [
 			{
 				"type": "link",
-				"name": "Website",
+				"name": "",
 				"target": "https://vikastmz.github.io/LiftingSVG/"
 			}
 		]

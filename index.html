@@ -149,10 +149,16 @@ layout: default
 		{% endif %}
 		{% endcapture %}
 
+		{% assign thumbnail_path = '/img/pubthumbs/' | append: pub.id | append: '.jpg' %}
+		{% assign jpg_thumbnail = site.static_files | where: 'path', thumbnail_path | first %}
+		{% unless jpg_thumbnail %}
+		{% assign thumbnail_path = '/img/pubthumbs/' | append: pub.id | append: '.png' %}
+		{% endunless %}
+
 		<div class='col-lg-3 col-md-4 col-xs-4 pubimagesection'>
 			<a target='_blank' href='{{ mainlink }}'><img
 					class='pubimage img img-responsive' width='200'
-					src='img/pubthumbs/{{ pub.id }}.png' /></a>
+					src='{{ thumbnail_path | relative_url }}' /></a>
 		</div>
 
 		<div class='col-lg-9 col-md-8 col-xs-8 pubtextsection'>

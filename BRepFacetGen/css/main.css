@@ -29,6 +29,7 @@ h1 {
   text-wrap: balance;
 }
 h1 strong { font-weight: 700; }
+.project-status { margin: -10px 0 14px; color: #686868; font-size: 1.2rem; text-align: center; }
 .authors, .affiliations {
   list-style: none;
   padding: 0;
